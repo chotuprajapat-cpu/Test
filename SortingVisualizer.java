@@ -45,7 +45,7 @@ public class SortingVisualizer extends JPanel {
                 if (array[j] > array[j + 1]) {
                     swap(j, j + 1);
                     repaint();
-                    Thread.sleep(20);
+                    Thread.sleep(20); // wpwp
                 }
             }
         }
